@@ -161,7 +161,7 @@ h3{font-size:18px;margin:22px 0 6px}
       <h2 style="margin:0 0 4px;font-size:20px">Γιατροί κοντά σας</h2>
       <p class="empty" id="radar-sum" style="margin-bottom:8px"></p>
       <svg id="radar" viewBox="0 0 320 320" width="100%" role="img" aria-label="Χάρτης ακτίνας: στο κέντρο η θέση σας και γύρω σας οι διαθέσιμοι γιατροί μέσα σε ακτίνα 1 χιλιομέτρου"></svg>
-      <p class="sample">Ενδεικτική απεικόνιση. Δεν εμφανίζονται ονόματα ή ακριβείς θέσεις γιατρών.</p>
+      <p class="sample">Δεν εμφανίζονται ονόματα ή ακριβείς θέσεις γιατρών.</p>
     </div>
   </div>
   <div class="card" style="margin-top:18px">
@@ -177,14 +177,14 @@ h3{font-size:18px;margin:22px 0 6px}
       <h3 id="mt">Τι αισθάνεστε;</h3>
       <p style="margin:0;color:var(--muted)">Επιλέξτε ό,τι ταιριάζει περισσότερο. Θα το δει ο γιατρός που θα αναλάβει.</p>
       <div class="opts" id="opts">
-        <button class="opt" data-s="Λιποθυμία / ζάλη"><span>😵</span>Λιποθυμία / ζάλη</button>
-        <button class="opt" data-s="Πόνος στο στήθος"><span>💔</span>Πόνος στο στήθος</button>
-        <button class="opt" data-s="Δύσπνοια"><span>🫁</span>Δύσπνοια</button>
-        <button class="opt" data-s="Τραυματισμός / πτώση"><span>🩹</span>Τραυματισμός / πτώση</button>
-        <button class="opt" data-s="Αιμορραγία"><span>🩸</span>Αιμορραγία</button>
-        <button class="opt" data-s="Σπασμοί / επιληπτική κρίση"><span>⚡</span>Σπασμοί / κρίση</button>
-        <button class="opt" data-s="Αλλεργική αντίδραση"><span>🤧</span>Αλλεργική αντίδραση</button>
-        <button class="opt" data-s="Άλλο / δεν ξέρω"><span>❓</span>Άλλο / δεν ξέρω</button>
+        <button class="opt" data-s="Λιποθυμία / ζάλη">Λιποθυμία / ζάλη</button>
+        <button class="opt" data-s="Πόνος στο στήθος">Πόνος στο στήθος</button>
+        <button class="opt" data-s="Δύσπνοια">Δύσπνοια</button>
+        <button class="opt" data-s="Τραυματισμός / πτώση">Τραυματισμός / πτώση</button>
+        <button class="opt" data-s="Αιμορραγία">Αιμορραγία</button>
+        <button class="opt" data-s="Σπασμοί / επιληπτική κρίση">Σπασμοί / κρίση</button>
+        <button class="opt" data-s="Αλλεργική αντίδραση">Αλλεργική αντίδραση</button>
+        <button class="opt" data-s="Άλλο / δεν ξέρω">Άλλο / δεν ξέρω</button>
       </div>
       <button class="btn ghost" id="m-cancel">Ακύρωση</button>
     </div>
@@ -264,8 +264,9 @@ h3{font-size:18px;margin:22px 0 6px}
 
 <section class="view legal" id="v-privacy">
   <h1 style="font-size:32px">Πολιτική απορρήτου</h1>
-<h2>1. Υπεύθυνος επεξεργασίας</h2>
-  <p>[Επωνυμία φορέα λειτουργίας], [διεύθυνση], email επικοινωνίας: [email]. Υπεύθυνος προστασίας δεδομένων (αν ορίζεται): [όνομα/email].</p>
+<div class="note"><b>Φοιτητική προσομοίωση:</b> Η παρούσα ιστοσελίδα είναι φοιτητική προσομοίωση και δεν αποτελεί πραγματική υπηρεσία. Δεν συλλέγονται και δεν αποθηκεύονται πραγματικά προσωπικά δεδομένα. Τα παρακάτω περιγράφουν πώς θα χειριζόταν τα δεδομένα η υπηρεσία αν λειτουργούσε.</div>
+  <h2>1. Υπεύθυνος επεξεργασίας</h2>
+  <p>Ως φοιτητική προσομοίωση, η σελίδα δεν έχει πραγματικό υπεύθυνο επεξεργασίας. Σε πραγματική λειτουργία, ο φορέας λειτουργίας θα δηλώνει εδώ την επωνυμία του και τον τρόπο επικοινωνίας για θέματα προσωπικών δεδομένων.</p>
   <h2>2. Ποια δεδομένα επεξεργαζόμαστε</h2>
   <ul>
     <li><b>Γιατροί:</b> ονοματεπώνυμο, email, ειδικότητα, Ιατρικός Σύλλογος, αριθμός μητρώου, κατάσταση διαθεσιμότητας.</li>
@@ -287,7 +288,7 @@ h3{font-size:18px;margin:22px 0 6px}
   <h2>6. Χρόνος διατήρησης</h2>
   <ul><li>Στοιχεία γιατρού: όσο ο λογαριασμός είναι ενεργός και διαγράφονται μετά το κλείσιμό του.</li><li>Τοποθεσία γιατρού: δεν αποθηκεύεται μόνιμα.</li><li>Αρχείο περιστατικών χωρίς ακριβή τοποθεσία (ώρα, κατάσταση): [π.χ. 12 μήνες] για στατιστικά και διερεύνηση κατάχρησης.</li></ul>
   <h2>7. Τα δικαιώματά σας</h2>
-  <p>Έχετε δικαίωμα πρόσβασης, διόρθωσης, διαγραφής, περιορισμού, φορητότητας και εναντίωσης, καθώς και ανάκλησης της συγκατάθεσης χωρίς να επηρεάζεται η προηγούμενη επεξεργασία. Επικοινωνήστε στο [email]. Μπορείτε επίσης να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr" target="_blank" rel="noopener">www.dpa.gr</a>).</p>
+  <p>Έχετε δικαίωμα πρόσβασης, διόρθωσης, διαγραφής, περιορισμού, φορητότητας και εναντίωσης, καθώς και ανάκλησης της συγκατάθεσης χωρίς να επηρεάζεται η προηγούμενη επεξεργασία. Μπορείτε επίσης να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr" target="_blank" rel="noopener">www.dpa.gr</a>).</p>
   <h2>8. Ασφάλεια</h2>
   <p>Κρυπτογράφηση κατά τη μεταφορά, περιορισμένη πρόσβαση διαχειριστών με καταγραφή ενεργειών και τακτικός έλεγχος. Σε περίπτωση παραβίασης θα ενημερώνονται η Αρχή και οι θιγόμενοι σύμφωνα με τον GDPR.</p>
   <h2>9. Cookies και αλλαγές</h2>
@@ -313,13 +314,7 @@ h3{font-size:18px;margin:22px 0 6px}
   var $=function(i){return document.getElementById(i)};
   var esc=function(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML};
   var RADIUS=1; // χλμ
-  var DOCS=[
-    {id:1,dist:0.3,ang:40,avail:true},
-    {id:2,dist:0.8,ang:150,avail:true},
-    {id:3,dist:0.6,ang:230,avail:false},
-    {id:4,dist:1.25,ang:300,avail:true},
-    {id:5,dist:0.95,ang:335,avail:true},
-    {id:6,dist:0.45,ang:100,avail:true}];
+  var DOCS=[]; // θα γεμίζει από τον server με τους διαθέσιμους γιατρούς {dist (χλμ), ang (μοίρες), avail}
   var inc=null;
   function now(){return new Date().toLocaleTimeString('el-GR',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}
   function log(t){inc.log.unshift({t:now(),m:t})}
@@ -337,7 +332,7 @@ h3{font-size:18px;margin:22px 0 6px}
     });
     s+='<circle cx="'+C+'" cy="'+C+'" r="11" fill="#c62828"/><circle cx="'+C+'" cy="'+C+'" r="20" fill="none" stroke="#c62828" stroke-width="2" opacity=".5"/>';
     s+='<text x="'+C+'" y="'+(C+36)+'" font-size="12" font-weight="700" text-anchor="middle" fill="currentColor">Εσείς</text>';
-    s+='<g font-size="11" fill="currentColor"><circle cx="20" cy="300" r="5" style="fill:var(--brand)"/><text x="30" y="304">διαθέσιμος γιατρός</text><circle cx="150" cy="300" r="5" style="fill:var(--muted);opacity:.5"/><text x="160" y="304">εκτός ακτίνας / μη διαθέσιμος</text></g>';
+    if(DOCS.length)s+='<g font-size="11" fill="currentColor"><circle cx="20" cy="300" r="5" style="fill:var(--brand)"/><text x="30" y="304">διαθέσιμος γιατρός</text><circle cx="150" cy="300" r="5" style="fill:var(--muted);opacity:.5"/><text x="160" y="304">εκτός ακτίνας / μη διαθέσιμος</text></g>';
     $('radar').innerHTML=s;
     $('radar').classList.toggle('alert',!!(inc&&!inc.done));
   }
@@ -345,12 +340,12 @@ h3{font-size:18px;margin:22px 0 6px}
   function render(){
     var n=DOCS.filter(inRange).length;
     $('radar-sum').innerHTML=inc&&!inc.done
-      ?'Ειδοποιήθηκαν <b>'+inc.notified+'</b> γιατροί σε ακτίνα <b>1 χλμ</b>.'
-      :'<b>'+n+'</b> διαθέσιμοι γιατροί σε ακτίνα <b>1 χλμ</b> από εσάς.';
+      ?(inc.notified?'Ειδοποιήθηκαν <b>'+inc.notified+'</b> γιατροί σε ακτίνα <b>1 χλμ</b>.':'Δεν βρέθηκαν διαθέσιμοι γιατροί σε ακτίνα 1 χλμ.')
+      :(n?'<b>'+n+'</b> διαθέσιμοι γιατροί σε ακτίνα <b>1 χλμ</b> από εσάς.':'Δεν βρέθηκαν διαθέσιμοι γιατροί σε ακτίνα 1 χλμ.');
     drawRadar();
     var st=$('status');
     if(inc&&!inc.done){
-      st.innerHTML='<span class="pill red">Ενεργό αίτημα</span> <b>'+esc(inc.sit)+'</b><p class="empty" style="margin-top:8px">Έχει ειδοποιηθεί το ΕΚΑΒ (166) και '+inc.notified+' γιατροί. Μείνετε σε ασφαλές σημείο. Ο πρώτος γιατρός που θα πατήσει «Έρχομαι» θα έρθει προς εσάς.</p>';
+      st.innerHTML='<span class="pill red">Ενεργό αίτημα</span> <b>'+esc(inc.sit)+'</b><p class="empty" style="margin-top:8px">'+(inc.notified?'Έχει ειδοποιηθεί το ΕΚΑΒ (166) και '+inc.notified+' γιατροί. Μείνετε σε ασφαλές σημείο. Ο πρώτος γιατρός που θα πατήσει «Έρχομαι» θα έρθει προς εσάς.':'Έχει ειδοποιηθεί το ΕΚΑΒ (166). Δεν βρέθηκαν διαθέσιμοι γιατροί κοντά σας, καλέστε και εσείς 166.')+'</p>';
     }else if(inc&&inc.done){
       st.innerHTML='<span class="pill no">Το αίτημα έκλεισε</span>';
     }else st.innerHTML='';
@@ -384,7 +379,7 @@ h3{font-size:18px;margin:22px 0 6px}
     inc={sit:picked,notified:n,done:false,log:[]};
     log('Αίτημα βοήθειας: «'+esc(picked)+'».');
     log('Ειδοποιήθηκε το ΕΚΑΒ (166).');
-    log(n?'Ειδοποιήθηκαν '+n+' διαθέσιμοι γιατροί σε ακτίνα 1 χλμ.':'Δεν υπάρχει διαθέσιμος γιατρός στην ακτίνα. Το ασθενοφόρο είναι καθ᾽ οδόν.');
+    log(n?'Ειδοποιήθηκαν '+n+' διαθέσιμοι γιατροί σε ακτίνα 1 χλμ.':'Δεν βρέθηκαν διαθέσιμοι γιατροί στην ακτίνα 1 χλμ.');
     render();
     if(location.hash!=='#help')location.hash='help';
   };
